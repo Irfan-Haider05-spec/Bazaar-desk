@@ -1,0 +1,27 @@
+:root { --ink: #14213d; --line: #d5dbe6; --brand: #1d4ed8; --soft: #f5f7fb; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--soft); }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+.narrow { max-width: 420px; }
+.landing { text-align: center; padding-top: 80px; }
+.top { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 12px 16px; background: #fff; border-bottom: 1px solid var(--line); }
+.top nav { display: flex; flex-wrap: wrap; gap: 14px; }
+a { color: var(--brand); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.landing .row { justify-content: center; }
+.between { justify-content: space-between; }
+.card { display: grid; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px; margin: 20px 0; }
+.card h2 { margin: 0; font-size: 1.1rem; }
+label { display: grid; gap: 4px; font-weight: 600; }
+input, select, textarea { font: inherit; padding: 9px 11px; border: 1px solid #8a94a6; border-radius: 7px; background: #fff; color: inherit; max-width: 100%; }
+button, .button { font: inherit; font-weight: 600; padding: 9px 16px; border: 0; border-radius: 7px; background: var(--brand); color: #fff; cursor: pointer; text-decoration: none; justify-self: start; }
+button:disabled { background: #5b6472; cursor: default; }
+.scroll { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+.numbers div { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+dt { font-size: 0.9rem; }
+dd { margin: 4px 0 0; font-size: 1.5rem; font-weight: 700; }
+.error { background: #fdecec; color: #8f1414; padding: 10px 14px; border-radius: 7px; margin: 0; }
+footer { max-width: 960px; margin: 0 auto; padding: 24px 16px; color: #b4bac4; }
